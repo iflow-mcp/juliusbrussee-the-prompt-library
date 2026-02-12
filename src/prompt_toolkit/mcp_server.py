@@ -84,5 +84,9 @@ async def search_prompts(query: str) -> str:
     except Exception as e:
         return f"An unexpected error occurred during search: {e}"
 
-if __name__ == "__main__":
+def main():
+    """Entry point for the MCP server."""
     mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main()
